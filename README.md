@@ -2,7 +2,7 @@
 
 **Effective Date:** March 25, 2026
 
-Thank you for using our application ("MKSORT MasterApp"). This Privacy Policy explains how we handle your information.
+Thank you for using our application ("IPL Prediction"). This Privacy Policy explains how we handle your information.
 
 ## 1. Information We Collect
 
